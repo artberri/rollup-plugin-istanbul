@@ -16,6 +16,9 @@ plugin that instruments code with Istanbul for coverage reporting.
 - `test/plugin.test.js`: tests against `src/`. `test/dist.test.js`: smoke
   tests for both built files, so it needs a fresh build. `test/helpers.js`
   bundles `test/fixtures/main.js` from inside `test/`.
+- `pnpm-workspace.yaml`: lists only the root package. Without it, the
+  `pnpm update -r` that Dependabot runs for the root also picks up the examples
+  and fails on their `file:../..` dependency. Don't add the examples to it.
 - `examples/karma`, `examples/karma-ts`: standalone example projects with
   their own `package.json` and lockfile, tested in CI. They depend on the
   plugin via `file:../..` and are ignored by the linter and formatter. Keep
