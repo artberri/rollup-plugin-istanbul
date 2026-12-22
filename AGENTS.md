@@ -94,8 +94,8 @@ Enforced by oxfmt (`.oxfmtrc.json`) and oxlint (`.oxlintrc.json`):
   PR, for example `feat: support rollup 4 (#54)`.
 - Pull requests should relate to an open issue (see
   `.github/PULL_REQUEST_TEMPLATE.md`).
-- Dependabot opens monthly grouped updates for the root package, the
-  examples and GitHub Actions, with a 14-day cooldown. It doesn't update
+- Dependabot opens monthly grouped updates for the root package, each
+  example and GitHub Actions, with a 14-day cooldown. It doesn't update
   `.prototools`.
 - Releases are published by `.github/workflows/publish.yml` when a GitHub
   release is published (directly, or from a draft). It stages the version on npm with trusted publishing
