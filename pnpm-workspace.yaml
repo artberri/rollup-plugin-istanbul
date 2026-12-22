@@ -1,0 +1,5 @@
+# Keep the examples out of the root project. They link the plugin with
+# `file:../..`, and without this file `pnpm update -r`, which Dependabot runs,
+# picks them up and fails.
+packages:
+  - "."
