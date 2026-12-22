@@ -11,16 +11,32 @@ updates:
         dependency-type: development
     versioning-strategy: increase-if-necessary
 
+  # One entry per example: with a shared one, Dependabot also tries to update
+  # a direct dependency of one example where it's only transitive in the other,
+  # and the run fails.
   - package-ecosystem: npm
-    directories:
-      - /examples/karma
-      - /examples/karma-ts
+    directory: /examples/karma
     schedule:
       interval: monthly
     cooldown:
       default-days: 14
     groups:
-      examples:
+      example-karma:
+        patterns:
+          - "*"
+    ignore:
+      # karma-chai needs chai's browser build, which chai 5 removed.
+      - dependency-name: chai
+        update-types: [version-update:semver-major]
+
+  - package-ecosystem: npm
+    directory: /examples/karma-ts
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 14
+    groups:
+      example-karma-ts:
         patterns:
           - "*"
     ignore:
