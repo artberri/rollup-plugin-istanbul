@@ -15,8 +15,8 @@
 	},
 	"license": "MIT",
 	"devDependencies": {
-		"@babel/core": "^8.1.2",
-		"@rollup/plugin-babel": "^7.1.0",
+		"@babel/core": "^8.1.5",
+		"@rollup/plugin-babel": "^7.2.0",
 		"chai": "^4.5.0",
 		"jsdom": "^31.0.1",
 		"karma": "^6.4.4",
@@ -27,7 +27,7 @@
 		"karma-mocha-reporter": "^2.2.5",
 		"karma-rollup-preprocessor": "^7.0.8",
 		"mocha": "^12.0.3",
-		"rollup": "^4.68.5",
+		"rollup": "^4.70.1",
 		"rollup-plugin-istanbul": "file:../.."
 	}
 }
