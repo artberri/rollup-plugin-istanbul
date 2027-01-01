@@ -62,9 +62,9 @@
 		"istanbul-lib-instrument": "^6.0.3"
 	},
 	"devDependencies": {
-		"oxfmt": "0.82.0",
-		"oxlint": "1.97.0",
-		"rollup": "^4.68.0"
+		"oxfmt": "0.83.0",
+		"oxlint": "1.98.0",
+		"rollup": "^5.0.4"
 	},
 	"peerDependencies": {
 		"rollup": "^3.0.0 || ^4.0.0"
